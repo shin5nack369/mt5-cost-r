@@ -135,7 +135,15 @@ net it does not; both camps are right about the number they are looking at.
 
 詳しい経緯は記事にあります（日本語）。
 
-- [MT5のスプレッドをPythonで実測する — ついでに「平均で割る」と4割ズレた話](https://qiita.com/shin5nack/items/efa2fabcf34a5563dc26)
+- [MT5のスプレッドをPythonで実測する — ついでに「平均で割る」と4割ズレた話](https://qiita.com/shin5nack/items/efa2fabcf34a5563dc26) — `docs/from-qiita-01-cost-r.md`
+- [単体テストが7項目すべて通ったのに、本番が1バイトも書かずに即死した](https://qiita.com/shin5nack/items/ca5d723e45710d9074a8) — `docs/from-qiita-02-wiring-test.md`
+- [比べる前に、分母がそろっているか確かめる — 10日で3回踏んだ](https://qiita.com/shin5nack/items/a19f8f1a86acd1055ba9) — `docs/from-qiita-03-denominator.md`
+- [バックテストは「でたらめ」と比べるまで信じない — 方向シャッフル・別の日・週ブロックの3つの対照（Python）](https://qiita.com/shin5nack/items/fc0d625a7e545aead36f) — `docs/from-qiita-04-random-control.md`
+- [「最初の30件でPF≥1なら合格」は、ほぼコイン投げだった — 小さな標本の判定の当たり具合をPythonで測る](https://qiita.com/shin5nack/items/ecfb067e9e92b2f9fbcc) — `docs/from-qiita-05-small-sample.md`
+- [結果を見てから線を動かさない — 事前宣言を sha256 で「鍵」にする約60行（Python）](https://qiita.com/shin5nack/items/046be48aa5264db98366) — `docs/from-qiita-06-prereg-lock.md`
+- [常駐プロセスの「無応答」を検知する — タイムアウト実行・ハートビート・自己診断（Python / 標準ライブラリのみ）](https://qiita.com/shin5nack/items/fac86bc9e37be2e8d458) — `docs/from-qiita-07-no-response.md`
+- [MT5のbid足でバックテストするとき、スプレッドは往復1回分 ── 2回引いていたのをPythonとテストで直した](https://qiita.com/shin5nack/items/ff35ec0d7d57f31945b3) — `docs/from-qiita-08-bidbar-cost.md`
+- [【バックテストする人向け】その手法が「本物か」確かめるのに何か月かかるか、Pythonで計算するやり方](https://qiita.com/shin5nack/items/3a77600543cd3188c184) — `docs/from-qiita-09-confirm-time.md`
 - [「ゴールデンクロスで買う」36通り、通過0件](https://note.com/shin5nack/n/n9ac9e4a0a60b)
 
 ---
