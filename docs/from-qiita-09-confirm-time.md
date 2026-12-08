@@ -69,3 +69,7 @@ src/gate_power.py       その件数で判定して大丈夫か
 src/confirm_time.py     ← この記事のコード
 src/watchdog.py         常駐プロセスの無応答を検知する
 ```
+
+---
+
+この着地ページの元になった Qiita 記事: https://qiita.com/shin5nack/items/3a77600543cd3188c184

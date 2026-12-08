@@ -43,3 +43,7 @@ MT5 のティックから、自分の口座・自分が約定する時間帯の�
 
 - 無料: [MT5のスプレッドをPythonで実測する（スクリプト全文）](https://note.com/shin5nack/n/nb05a3187932b)
 - 全7日ぶん（有料 ¥1,980）: [その「勝てるんじゃない?」、1週間でEAになります。](https://note.com/shin5nack/n/nc4a4be190d8d)
+
+---
+
+この着地ページの元になった Qiita 記事: https://qiita.com/shin5nack/items/efa2fabcf34a5563dc26

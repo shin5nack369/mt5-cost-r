@@ -33,3 +33,7 @@ python src/dryrun_wiring.py
 単体テストが通ってから本番が死ぬまでの経緯も、その7日ぶんに入っています。
 
 - 全7日ぶん（有料 ¥1,980）: [その「勝てるんじゃない?」、1週間でEAになります。](https://note.com/shin5nack/n/nc4a4be190d8d)
+
+---
+
+この着地ページの元になった Qiita 記事: https://qiita.com/shin5nack/items/ca5d723e45710d9074a8

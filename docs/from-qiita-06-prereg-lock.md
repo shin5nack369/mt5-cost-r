@@ -48,3 +48,7 @@ cd src && python -m unittest test_prereg_lock
 
 - 無料: [「これは！」と思ったのに不採用になったEA戦術100選](https://note.com/shin5nack/n/ne2065db94883)
 - 手順の全体（有料 ¥1,980）: [その「勝てるんじゃない?」、1週間でEAになります。](https://note.com/shin5nack/n/nc4a4be190d8d)
+
+---
+
+この着地ページの元になった Qiita 記事: https://qiita.com/shin5nack/items/046be48aa5264db98366
