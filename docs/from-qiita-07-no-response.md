@@ -72,3 +72,7 @@ src/watchdog.py         ← この記事のコード
 - [建値ストップを外したら、同じ取引で利益が6.5倍になりました](https://note.com/shin5nack/n/na11c30b7c10e)（無料）
 
 ※ 投資助言ではありません。数字はすべて筆者の口座・筆者の検証条件でのものです。
+
+---
+
+この着地ページの元になった Qiita 記事: https://qiita.com/shin5nack/items/fac86bc9e37be2e8d458
