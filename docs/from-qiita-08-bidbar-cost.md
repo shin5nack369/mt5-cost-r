@@ -68,3 +68,7 @@ src/gate_power.py       その件数で判定して大丈夫かを先に計算�
 src/confirm_time.py     本物か確かめるのに何か月かかるかを計算する
 src/watchdog.py         常駐プロセスの無応答を検知する
 ```
+
+---
+
+この着地ページの元になった Qiita 記事: https://qiita.com/shin5nack/items/ff35ec0d7d57f31945b3
