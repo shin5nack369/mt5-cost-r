@@ -48,3 +48,7 @@ gate_power(trade_r, n=30, pf_min=1.0)
 
 - 無料: [30件の判定を回している途中の記録（最初の8件が全部損切りになった回）](https://note.com/shin5nack/n/n48b659564729)
 - 手順の全体（有料 ¥1,980）: [その「勝てるんじゃない?」、1週間でEAになります。](https://note.com/shin5nack/n/nc4a4be190d8d)
+
+---
+
+この着地ページの元になった Qiita 記事: https://qiita.com/shin5nack/items/ecfb067e9e92b2f9fbcc
